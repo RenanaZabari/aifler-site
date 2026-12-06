@@ -523,6 +523,11 @@ section { padding: 88px 0; }
 .dark-section { background: #26294a; color: #f2f2f7; }
 .dark-section .big-title { color: #f2f2f7; }
 @media (prefers-color-scheme: dark) { .dark-section { background: #181a28; } }
+.dark-section .eyebrow { color: #a7f0e1; }
+.dark-section .big-lead { color: #dcdcec; }
+.dark-section :is(.mini-card, .features li, .steps li, .gift-box, .faq details, .table-wrap, .limits li) { color: var(--ink); }
+.dark-section .gift-box .big-title { color: var(--ink); }
+.dark-section .gift-box .eyebrow { color: var(--accent-2); }
 .agent-row {
   display: grid;
   grid-template-columns: 1.1fr 1fr;
@@ -907,6 +912,26 @@ h2.is-in .rw-in { transform: none; }
 }
 
 .steps4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+/* card rows with no lone card */
+.cards4 { grid-template-columns: 1fr; }
+@media (min-width: 700px) { .cards4 { grid-template-columns: repeat(2, 1fr); } }
+.cards-row3 { grid-template-columns: 1fr; }
+@media (min-width: 800px) { .cards-row3 { grid-template-columns: repeat(3, 1fr); } }
+.cards-center3 { display: flex; flex-wrap: wrap; justify-content: center; }
+.cards-center3 > * { flex: 0 1 100%; }
+@media (min-width: 600px) { .cards-center3 > * { flex-basis: calc((100% - 20px) / 2); } }
+@media (min-width: 900px) { .cards-center3 > * { flex-basis: calc((100% - 40px) / 3); } }
+.sec-center .steps4 { grid-template-columns: 1fr; }
+@media (min-width: 600px) { .sec-center .steps4 { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .sec-center .steps4 { grid-template-columns: repeat(4, 1fr); } }
+
+/* centered section heading above card grids */
+.sec-center > .eyebrow { display: block; text-align: center; }
+.sec-center > .big-title, .sec-center > .big-lead { text-align: center; }
+.sec-center > .big-lead.narrow { margin-inline: auto; }
+.sec-center .mini-card, .sec-center .features li, .sec-center .steps li { text-align: start; }
+
 .first-talk {
   margin-top: 32px; background: var(--surface); border-radius: 24px; padding: 26px 28px;
   border-inline-start: 6px solid var(--accent-2);
