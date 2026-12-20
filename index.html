@@ -298,19 +298,19 @@
               </div>
             </div>
           </div>
-          <div class="flip" style="--c: var(--dash)" data-agent="dash">
+          <div class="flip" style="--c: var(--sammy)" data-agent="evyatar">
             <div class="flip-inner">
               <div class="flip-face flip-front">
-                <span class="flip-tag">דשבורדים לדוגמה</span>
-                <span class="flip-emoji" aria-hidden="true">📊</span>
-                <h3>דשבורדים</h3>
-                <p>מסך למנהל המכירות, ומסך אישי לכל איש מכירות</p>
-                <button type="button" class="flip-turn">מה רואים בו ←</button>
+                <span class="flip-tag">סוכן מוכן</span>
+                <span class="flip-emoji" aria-hidden="true">🎬</span>
+                <h3>אביתר</h3>
+                <p>סרטוני אווטאר בלי להצטלם</p>
+                <button type="button" class="flip-turn">מה הוא עושה ←</button>
               </div>
               <div class="flip-face flip-back" inert>
-                <h3>📊 דשבורדים</h3>
-                <p>מנהל המכירות רואה את כל הצוות: הכנסות, מרפאות שצריכות טיפול דחוף, חובות ולקוחות בירידה. כל איש מכירות רואה רק את המרפאות שלו. הכל נבנה מהדיווחים שאנשי השטח כבר שולחים ללינה.</p>
-                <button type="button" class="flip-open" aria-expanded="false" aria-controls="agent-dash">לראות את הדשבורד</button>
+                <h3>🎬 אביתר</h3>
+                <p>מלווה אותך מרעיון ועד סרטון מוכן שבו הדמות הדיגיטלית שלך מדברת: תסריט, הקלטת קול, בחירת מראה ועריכה עם כתוביות. בלי לצלם כל פעם.</p>
+                <button type="button" class="flip-open" aria-expanded="false" aria-controls="agent-evyatar">כל הפרטים וההדגמה</button>
                 <button type="button" class="flip-return">חזרה</button>
               </div>
             </div>
@@ -349,22 +349,54 @@
               </div>
             </div>
           </div>
-          <div class="flip" style="--c: var(--sammy)" data-agent="evyatar">
-            <div class="flip-inner">
-              <div class="flip-face flip-front">
-                <span class="flip-tag">סוכן מוכן</span>
-                <span class="flip-emoji" aria-hidden="true">🎬</span>
-                <h3>אביתר</h3>
-                <p>סרטוני אווטאר בלי להצטלם</p>
-                <button type="button" class="flip-turn">מה הוא עושה ←</button>
-              </div>
-              <div class="flip-face flip-back" inert>
-                <h3>🎬 אביתר</h3>
-                <p>מלווה אותך מרעיון ועד סרטון מוכן שבו הדמות הדיגיטלית שלך מדברת: תסריט, הקלטת קול, בחירת מראה ועריכה עם כתוביות. בלי לצלם כל פעם.</p>
-                <a class="flip-open" href="/evyatar/" aria-expanded="false" style="text-align:center;text-decoration:none">לדף של אביתר</a>
-                <button type="button" class="flip-return">חזרה</button>
-              </div>
-            </div>
+        </div>
+        <div class="agent-full" id="agent-evyatar" hidden>
+        <div class="agent-row reveal">
+            <article class="card card-sammy" aria-labelledby="evyatar-title">
+              <img class="card-cover" src="/assets/photos/evyatar-hero.jpg" alt="" width="720" height="1280" loading="lazy" style="object-position:50% 18%">
+              <span class="num" aria-hidden="true">06</span>
+              <span class="tag-example">סוכן מוכן לרכישה</span>
+              <h3 id="evyatar-title"><span class="emoji" aria-hidden="true">🎬</span>אביתר - סרטוני אווטאר בלי להצטלם</h3>
+              <dl>
+                <dt>מה הוא עושה</dt>
+                <dd>מלווה אותך מרעיון ועד סרטון ערוך שבו הדמות הדיגיטלית שלך מדברת, בלי לעמוד מול המצלמה בכל פעם. הוא מוביל, שאלה אחת בכל פעם.</dd>
+                <dt>מה מקבלים</dt>
+                <dd>
+                  <ul>
+                    <li>תסריט קצר לפי מה שרוצים להגיד, בלי הבטחות או מספרים שלא ביקשת.</li>
+                    <li>הקלטת קול שלך, והדמות אומרת בדיוק את מה שהקלטת.</li>
+                    <li>מראה לכל קטע: על כל המסך, בפינה, בחצי מסך ועוד.</li>
+                    <li>עריכה וכתוביות שמתחלפות עם הדיבור, קובץ לרשתות וקובץ קל לוואטסאפ.</li>
+                    <li>דשבורד שנפתח בדפדפן על המחשב ומראה כל סרטון ובאיזה שלב הוא.</li>
+                  </ul>
+                </dd>
+                <dt>איפה הוא עובד</dt>
+                <dd>בתוך Claude Code על המחשב שלך. את הדמות עצמה בונים ב-HeyGen.</dd>
+              </dl>
+              <details class="more">
+                <summary>עוד פרטים: למי זה מתאים, עלויות ומה חשוב לדעת</summary>
+                <dl>
+                  <dt>בשביל מי</dt>
+                  <dd>מי שצריך סרטונים לרשתות ואין לו כוח להצטלם בכל פעם.</dd>
+                  <dt>עלויות נוספות</dt>
+                  <dd>מנוי נפרד ל-HeyGen בשביל הדמות שמדברת, ומנוי Claude שאביתר עובד בתוכו. לפני כל סרטון יש טיוטה בלי עלות.</dd>
+                  <dt>חשוב לדעת</dt>
+                  <dd>אביתר לא מעלה לרשתות. אווטאר רק של מי שהסכים.</dd>
+                </dl>
+              </details>
+              <p class="price">מחיר ורכישה: <span>בדף של אביתר.</span></p>
+              <a class="btn" href="/evyatar/">לדף של אביתר ←</a>
+            </article>
+            <figure class="viz brief reveal" aria-label="הדגמה: ארבעת הצעדים של אביתר">
+              <div class="viz-head"><strong>🎬 מרעיון לסרטון</strong><span class="demo-tag">ארבעה צעדים</span></div>
+              <p class="brief-who">סרטון חדש</p>
+              <ul class="brief-list">
+                <li><span class="brief-k">1. תסריט</span><span>מספרים מה רוצים להגיד, ואביתר מציע תסריט קצר</span></li>
+                <li><span class="brief-k">2. קול</span><span>מקליטים את התסריט בקול שלך</span></li>
+                <li><span class="brief-k">3. מראה</span><span>אביתר מחלק לקטעים, ולכל קטע בוחרים איך הדמות נראית</span></li>
+                <li><span class="brief-k">4. עריכה</span><span>חיתוך, כתוביות, וקובץ מוכן לרשתות</span></li>
+              </ul>
+            </figure>
           </div>
         </div>
         <div class="agent-full" id="agent-lina" hidden>
@@ -384,6 +416,7 @@
                     <li>תדריך לפני ביקור: מה נקנה, מה ירד, מה סוכם בפעם הקודמת ומה פתוח בגבייה.</li>
                     <li>תוכנית יום: היא עוזרת לבחור את הרופאים ששווה להגיע אליהם - מי שלא ראו מזמן, מי שהמכירות שלו ירדו, מי שיש לו חוב - מסדרת אותם לפי מרחק, וכותבת ליד כל אחד למה.</li>
                     <li>רופא שלא קנה הרבה זמן: מה הוא קנה לפני שהפסיק ולמה עזב, כדי לא להיכנס אליו מאפס.</li>
+                    <li>דשבורד למנהל המכירות ומסך אישי לכל איש מכירות, שנבנים מהדיווחים של אנשי השטח (בהדגמה למטה).</li>
                   </ul>
                 </dd>
                 <dt>איפה היא עובדת</dt>
@@ -415,6 +448,55 @@
               </ul>
             </figure>
           </div>
+          <figure class="dm reveal" aria-label="הדגמה: דשבורד של מנהל מכירות">
+            <div class="dm-bar">
+              <div class="dm-tabs" role="tablist" aria-label="מסכי הדשבורד">
+                <button type="button" role="tab" class="dm-tab" id="dmt-1" aria-controls="dmp-1" aria-selected="true">מסך מנהל מכירות</button>
+                <button type="button" role="tab" class="dm-tab" id="dmt-2" aria-controls="dmp-2" aria-selected="false" tabindex="-1">מסך איש מכירות</button>
+              </div>
+              <span class="demo-tag">הדגמה · שמות ומספרים בדויים</span>
+            </div>
+            <div class="dm-panel" id="dmp-1" role="tabpanel" aria-labelledby="dmt-1">
+              <div class="dm-seg" aria-hidden="true"><span>יום</span><span>שבוע</span><span class="on">חודש</span><span>שנה</span></div>
+              <h4 class="dm-h">דחוף מהשטח</h4>
+              <div class="dm-urgent">
+                <div class="dm-u dm-u-red"><strong>ד"ר עידו נבון · נתניה</strong><span>לא הזמין 47 יום, ובדרך כלל מזמין כל חודש.</span><em>שירה אביב · הצעד הבא: שיחה השבוע</em></div>
+                <div class="dm-u dm-u-amber"><strong>ד"ר ליאת רמון · באר שבע</strong><span>חוב פתוח של 18,400 ₪, חלקו בפיגור.</span><em>אלון דגן · הצעד הבא: תזכורת</em></div>
+              </div>
+              <h4 class="dm-h">אנשי השטח</h4>
+              <div class="dm-reps">
+                <div class="dm-rep" style="--r:#2a78d6"><b>שירה אביב</b><strong>₪412K</strong><span class="dm-pill dm-up">+8%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,18 14,15 28,17 42,10 56,12 70,5 80,6"/></svg><small>31 הזמנות · ₪356K נגבו · 24 ביקורים</small></div>
+                <div class="dm-rep" style="--r:#eb6834"><b>אלון דגן</b><strong>₪368K</strong><span class="dm-pill dm-down">-4%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,6 14,8 28,7 42,12 56,11 70,16 80,15"/></svg><small>27 הזמנות · ₪301K נגבו · 19 ביקורים</small></div>
+                <div class="dm-rep" style="--r:#1baf7a"><b>נועם ברקוביץ</b><strong>₪295K</strong><span class="dm-pill dm-up">+12%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,20 14,18 28,15 42,14 56,9 70,8 80,4"/></svg><small>22 הזמנות · ₪270K נגבו · 21 ביקורים</small></div>
+              </div>
+              <h4 class="dm-h">חובות ובעיות</h4>
+              <div class="dm-chips">
+                <span><b>6</b>חוב באיחור</span><span><b>9</b>לקוחות בירידה</span><span><b>4</b>בלי קשר 30+ יום</span><span><b>7</b>הזמינו דרך המשרד</span><span><b>3</b>הטבות לבדיקה</span>
+              </div>
+            </div>
+            <div class="dm-panel" id="dmp-2" role="tabpanel" aria-labelledby="dmt-2" hidden>
+              <h4 class="dm-h dm-clinic" style="color:#2a78d6">שירה אביב · המסך האישי שלי</h4>
+              <div class="dm-tiles">
+                <div><b>₪412K</b><span>הכנסות החודש</span></div>
+                <div><b>31</b><span>הזמנות</span></div>
+                <div><b>₪356K</b><span>נגבו</span></div>
+                <div><b>24</b><span>ביקורים ושיחות</span></div>
+              </div>
+              <h4 class="dm-h">דחוף אצלי</h4>
+              <div class="dm-urgent">
+                <div class="dm-u dm-u-red"><strong>ד"ר עידו נבון · נתניה</strong><span>לא הזמין 47 יום. סוכם לשלוח לו מחקר.</span><em>הצעד הבא: שיחה השבוע</em></div>
+                <div class="dm-u dm-u-amber"><strong>ד"ר ליאת רמון · באר שבע</strong><span>חוב פתוח של 18,400 ₪.</span><em>הצעד הבא: תזכורת</em></div>
+              </div>
+              <h4 class="dm-h">הזמנות לפי חודש</h4>
+              <div class="dm-bars" aria-hidden="true"><i style="--h:60%"></i><i style="--h:72%"></i><i style="--h:55%"></i><i style="--h:80%"></i><i style="--h:68%"></i><i style="--h:90%"></i></div>
+              <h4 class="dm-h">המרפאות שלי, לפי סדר עדיפות</h4>
+              <ul class="dm-time">
+                <li><b>1. ד"ר עידו נבון · נתניה</b>לא הוזמן מזמן, ויש הבטחה פתוחה.</li>
+                <li><b>2. ד"ר ליאת רמון · באר שבע</b>חוב פתוח, שווה שיחה לפני ביקור.</li>
+                <li><b>3. ד"ר רותם אדלר · חיפה</b>ירידה בהזמנות לעומת הרבעון הקודם.</li>
+              </ul>
+            </div>
+          </figure>
         </div>
         <div class="agent-full" id="agent-noa" hidden>
         <div class="agent-row agent-row-flip reveal">
@@ -637,57 +719,6 @@
               <div class="viz-note">🔍 חיוב חדש של 39.90 ₪ - פני שואלת לפני שהיא מסווגת</div>
             </figure>
           </div>
-        </div>
-        <div class="agent-full" id="agent-dash" hidden>
-          <figure class="dm reveal" aria-label="הדגמה: דשבורד של מנהל מכירות">
-            <div class="dm-bar">
-              <div class="dm-tabs" role="tablist" aria-label="מסכי הדשבורד">
-                <button type="button" role="tab" class="dm-tab" id="dmt-1" aria-controls="dmp-1" aria-selected="true">מסך מנהל מכירות</button>
-                <button type="button" role="tab" class="dm-tab" id="dmt-2" aria-controls="dmp-2" aria-selected="false" tabindex="-1">מסך איש מכירות</button>
-              </div>
-              <span class="demo-tag">הדגמה · שמות ומספרים בדויים</span>
-            </div>
-            <div class="dm-panel" id="dmp-1" role="tabpanel" aria-labelledby="dmt-1">
-              <div class="dm-seg" aria-hidden="true"><span>יום</span><span>שבוע</span><span class="on">חודש</span><span>שנה</span></div>
-              <h4 class="dm-h">דחוף מהשטח</h4>
-              <div class="dm-urgent">
-                <div class="dm-u dm-u-red"><strong>ד"ר עידו נבון · נתניה</strong><span>לא הזמין 47 יום, ובדרך כלל מזמין כל חודש.</span><em>שירה אביב · הצעד הבא: שיחה השבוע</em></div>
-                <div class="dm-u dm-u-amber"><strong>ד"ר ליאת רמון · באר שבע</strong><span>חוב פתוח של 18,400 ₪, חלקו בפיגור.</span><em>אלון דגן · הצעד הבא: תזכורת</em></div>
-              </div>
-              <h4 class="dm-h">אנשי השטח</h4>
-              <div class="dm-reps">
-                <div class="dm-rep" style="--r:#2a78d6"><b>שירה אביב</b><strong>₪412K</strong><span class="dm-pill dm-up">+8%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,18 14,15 28,17 42,10 56,12 70,5 80,6"/></svg><small>31 הזמנות · ₪356K נגבו · 24 ביקורים</small></div>
-                <div class="dm-rep" style="--r:#eb6834"><b>אלון דגן</b><strong>₪368K</strong><span class="dm-pill dm-down">-4%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,6 14,8 28,7 42,12 56,11 70,16 80,15"/></svg><small>27 הזמנות · ₪301K נגבו · 19 ביקורים</small></div>
-                <div class="dm-rep" style="--r:#1baf7a"><b>נועם ברקוביץ</b><strong>₪295K</strong><span class="dm-pill dm-up">+12%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,20 14,18 28,15 42,14 56,9 70,8 80,4"/></svg><small>22 הזמנות · ₪270K נגבו · 21 ביקורים</small></div>
-              </div>
-              <h4 class="dm-h">חובות ובעיות</h4>
-              <div class="dm-chips">
-                <span><b>6</b>חוב באיחור</span><span><b>9</b>לקוחות בירידה</span><span><b>4</b>בלי קשר 30+ יום</span><span><b>7</b>הזמינו דרך המשרד</span><span><b>3</b>הטבות לבדיקה</span>
-              </div>
-            </div>
-            <div class="dm-panel" id="dmp-2" role="tabpanel" aria-labelledby="dmt-2" hidden>
-              <h4 class="dm-h dm-clinic" style="color:#2a78d6">שירה אביב · המסך האישי שלי</h4>
-              <div class="dm-tiles">
-                <div><b>₪412K</b><span>הכנסות החודש</span></div>
-                <div><b>31</b><span>הזמנות</span></div>
-                <div><b>₪356K</b><span>נגבו</span></div>
-                <div><b>24</b><span>ביקורים ושיחות</span></div>
-              </div>
-              <h4 class="dm-h">דחוף אצלי</h4>
-              <div class="dm-urgent">
-                <div class="dm-u dm-u-red"><strong>ד"ר עידו נבון · נתניה</strong><span>לא הזמין 47 יום. סוכם לשלוח לו מחקר.</span><em>הצעד הבא: שיחה השבוע</em></div>
-                <div class="dm-u dm-u-amber"><strong>ד"ר ליאת רמון · באר שבע</strong><span>חוב פתוח של 18,400 ₪.</span><em>הצעד הבא: תזכורת</em></div>
-              </div>
-              <h4 class="dm-h">הזמנות לפי חודש</h4>
-              <div class="dm-bars" aria-hidden="true"><i style="--h:60%"></i><i style="--h:72%"></i><i style="--h:55%"></i><i style="--h:80%"></i><i style="--h:68%"></i><i style="--h:90%"></i></div>
-              <h4 class="dm-h">המרפאות שלי, לפי סדר עדיפות</h4>
-              <ul class="dm-time">
-                <li><b>1. ד"ר עידו נבון · נתניה</b>לא הוזמן מזמן, ויש הבטחה פתוחה.</li>
-                <li><b>2. ד"ר ליאת רמון · באר שבע</b>חוב פתוח, שווה שיחה לפני ביקור.</li>
-                <li><b>3. ד"ר רותם אדלר · חיפה</b>ירידה בהזמנות לעומת הרבעון הקודם.</li>
-              </ul>
-            </div>
-          </figure>
         </div>
       </div>
     </section>

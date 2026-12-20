@@ -305,19 +305,19 @@
               </div>
             </div>
           </div>
-          <div class="flip" style="--c: var(--dash)" data-agent="dash">
+          <div class="flip" style="--c: var(--sammy)" data-agent="evyatar">
             <div class="flip-inner">
               <div class="flip-face flip-front">
-                <span class="flip-tag">Sample dashboards</span>
-                <span class="flip-emoji" aria-hidden="true">📊</span>
-                <h3>Dashboards</h3>
-                <p>A screen for the sales manager, and a personal screen for each sales rep</p>
-                <button type="button" class="flip-turn">What's on it →</button>
+                <span class="flip-tag">Ready-made</span>
+                <span class="flip-emoji" aria-hidden="true">🎬</span>
+                <h3>Evyatar</h3>
+                <p>Avatar videos, without filming</p>
+                <button type="button" class="flip-turn">What he does →</button>
               </div>
               <div class="flip-face flip-back" inert>
-                <h3>📊 Dashboards</h3>
-                <p>The sales manager sees the whole team: revenue, clinics that need urgent attention, debts and declining customers. Each sales rep sees only their own clinics. It's all built from the reports the field team already sends to Lina.</p>
-                <button type="button" class="flip-open" aria-expanded="false" aria-controls="agent-dash">See the dashboard</button>
+                <h3>🎬 Evyatar</h3>
+                <p>Takes you from an idea to a finished video where your digital character talks: script, voice recording, look and captions. No filming each time.</p>
+                <button type="button" class="flip-open" aria-expanded="false" aria-controls="agent-evyatar">All the details and demo</button>
                 <button type="button" class="flip-return">Back</button>
               </div>
             </div>
@@ -356,22 +356,54 @@
               </div>
             </div>
           </div>
-          <div class="flip" style="--c: var(--sammy)" data-agent="evyatar">
-            <div class="flip-inner">
-              <div class="flip-face flip-front">
-                <span class="flip-tag">Ready-made</span>
-                <span class="flip-emoji" aria-hidden="true">🎬</span>
-                <h3>Evyatar</h3>
-                <p>Avatar videos, without filming</p>
-                <button type="button" class="flip-turn">What he does →</button>
-              </div>
-              <div class="flip-face flip-back" inert>
-                <h3>🎬 Evyatar</h3>
-                <p>Takes you from an idea to a finished video where your digital character talks: script, voice recording, look and captions. No filming each time.</p>
-                <a class="flip-open" href="/en/evyatar/" aria-expanded="false" style="text-align:center;text-decoration:none">See Evyatar</a>
-                <button type="button" class="flip-return">Back</button>
-              </div>
-            </div>
+        </div>
+        <div class="agent-full" id="agent-evyatar" hidden>
+        <div class="agent-row reveal">
+            <article class="card card-sammy" aria-labelledby="evyatar-title">
+              <img class="card-cover" src="/assets/photos/evyatar-hero.jpg" alt="" width="720" height="1280" loading="lazy" style="object-position:50% 18%">
+              <span class="num" aria-hidden="true">06</span>
+              <span class="tag-example">Ready-made agent</span>
+              <h3 id="evyatar-title"><span class="emoji" aria-hidden="true">🎬</span>Evyatar - avatar videos without filming</h3>
+              <dl>
+                <dt>What he does</dt>
+                <dd>Takes you from an idea to an edited video where your digital avatar talks, so you do not have to stand in front of a camera every time. He leads, one question at a time.</dd>
+                <dt>What you get</dt>
+                <dd>
+                  <ul>
+                    <li>A short script based on what you want to say, with no promises or numbers you did not ask for.</li>
+                    <li>Your own voice recording, and the avatar says exactly what you recorded.</li>
+                    <li>A look for every segment: full screen, in a corner, half screen and more.</li>
+                    <li>Editing and captions that change with the speech, a file for social media and a light file for WhatsApp.</li>
+                    <li>A dashboard that opens in the browser on your computer and shows every video and its stage.</li>
+                  </ul>
+                </dd>
+                <dt>Where he works</dt>
+                <dd>Inside Claude Code on your computer. The avatar itself is built in HeyGen.</dd>
+              </dl>
+              <details class="more">
+                <summary>More details: who it fits, extra costs and what to know</summary>
+                <dl>
+                  <dt>Who it is for</dt>
+                  <dd>Anyone who needs videos for social media and does not want to film every time.</dd>
+                  <dt>Extra costs</dt>
+                  <dd>A separate HeyGen subscription for the talking avatar, and the Claude subscription Evyatar works inside. Before every video there is a free draft.</dd>
+                  <dt>Good to know</dt>
+                  <dd>Evyatar does not post to social media. An avatar only of someone who agreed.</dd>
+                </dl>
+              </details>
+              <p class="price">Price and purchase: <span>on Evyatar's own page.</span></p>
+              <a class="btn" href="/en/evyatar/">To Evyatar's page ←</a>
+            </article>
+            <figure class="viz brief reveal" aria-label="Demo: the four steps of Evyatar">
+              <div class="viz-head"><strong>🎬 From idea to video</strong><span class="demo-tag">Four steps</span></div>
+              <p class="brief-who">A new video</p>
+              <ul class="brief-list">
+                <li><span class="brief-k">1. Script</span><span>You say what you want, and Evyatar suggests a short script</span></li>
+                <li><span class="brief-k">2. Voice</span><span>You record the script in your own voice</span></li>
+                <li><span class="brief-k">3. Look</span><span>Evyatar splits it into segments, and you choose the look of each</span></li>
+                <li><span class="brief-k">4. Editing</span><span>Cutting, captions, and a file ready for social media</span></li>
+              </ul>
+            </figure>
           </div>
         </div>
         <div class="agent-full" id="agent-lina" hidden>
@@ -391,6 +423,7 @@
                     <li>A briefing before a visit: what was bought, what dropped, what was agreed last time and what's open in collections.</li>
                     <li>A day plan: she helps pick the dentists worth visiting - the ones not seen in a while, the ones whose sales dropped, the ones with a debt - sorts them by distance, and writes next to each one why.</li>
                     <li>A dentist who hasn't bought in a long time: what he bought before he stopped and why he left, so you don't walk in from scratch.</li>
+                    <li>A dashboard for the sales manager and a personal screen for each sales rep, built from the field reports (see the demo below).</li>
                   </ul>
                 </dd>
                 <dt>Where she works</dt>
@@ -422,6 +455,55 @@
               </ul>
             </figure>
           </div>
+          <figure class="dm reveal" aria-label="Demo: a sales manager's dashboard">
+            <div class="dm-bar">
+              <div class="dm-tabs" role="tablist" aria-label="Dashboard screens">
+                <button type="button" role="tab" class="dm-tab" id="dmt-1" aria-controls="dmp-1" aria-selected="true">Sales manager screen</button>
+                <button type="button" role="tab" class="dm-tab" id="dmt-2" aria-controls="dmp-2" aria-selected="false" tabindex="-1">Sales rep screen</button>
+              </div>
+              <span class="demo-tag">Demo · fictional names and numbers</span>
+            </div>
+            <div class="dm-panel" id="dmp-1" role="tabpanel" aria-labelledby="dmt-1">
+              <div class="dm-seg" aria-hidden="true"><span>Day</span><span>Week</span><span class="on">Month</span><span>Year</span></div>
+              <h4 class="dm-h">Urgent from the field</h4>
+              <div class="dm-urgent">
+                <div class="dm-u dm-u-red"><strong>Dr. Ido Navon · Netanya</strong><span>Hasn't ordered in 47 days, and usually orders every month.</span><em>Shira Aviv · Next step: a call this week</em></div>
+                <div class="dm-u dm-u-amber"><strong>Dr. Liat Ramon · Be'er Sheva</strong><span>Open debt of 18,400 ₪, part of it overdue.</span><em>Alon Dagan · Next step: a reminder</em></div>
+              </div>
+              <h4 class="dm-h">The field team</h4>
+              <div class="dm-reps">
+                <div class="dm-rep" style="--r:#2a78d6"><b>Shira Aviv</b><strong>₪412K</strong><span class="dm-pill dm-up">+8%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,18 14,15 28,17 42,10 56,12 70,5 80,6"/></svg><small>31 orders · ₪356K collected · 24 visits</small></div>
+                <div class="dm-rep" style="--r:#eb6834"><b>Alon Dagan</b><strong>₪368K</strong><span class="dm-pill dm-down">-4%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,6 14,8 28,7 42,12 56,11 70,16 80,15"/></svg><small>27 orders · ₪301K collected · 19 visits</small></div>
+                <div class="dm-rep" style="--r:#1baf7a"><b>Noam Berkovitz</b><strong>₪295K</strong><span class="dm-pill dm-up">+12%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,20 14,18 28,15 42,14 56,9 70,8 80,4"/></svg><small>22 orders · ₪270K collected · 21 visits</small></div>
+              </div>
+              <h4 class="dm-h">Debts and issues</h4>
+              <div class="dm-chips">
+                <span><b>6</b>Overdue debt</span><span><b>9</b>Declining customers</span><span><b>4</b>No contact 30+ days</span><span><b>7</b>Ordered through the office</span><span><b>3</b>Discounts to review</span>
+              </div>
+            </div>
+            <div class="dm-panel" id="dmp-2" role="tabpanel" aria-labelledby="dmt-2" hidden>
+              <h4 class="dm-h dm-clinic" style="color:#2a78d6">Shira Aviv · My personal screen</h4>
+              <div class="dm-tiles">
+                <div><b>₪412K</b><span>Revenue this month</span></div>
+                <div><b>31</b><span>Orders</span></div>
+                <div><b>₪356K</b><span>Collected</span></div>
+                <div><b>24</b><span>Visits and calls</span></div>
+              </div>
+              <h4 class="dm-h">Urgent for me</h4>
+              <div class="dm-urgent">
+                <div class="dm-u dm-u-red"><strong>Dr. Ido Navon · Netanya</strong><span>Hasn't ordered in 47 days. Agreed to send him a study.</span><em>Next step: a call this week</em></div>
+                <div class="dm-u dm-u-amber"><strong>Dr. Liat Ramon · Be'er Sheva</strong><span>Open debt of 18,400 ₪.</span><em>Next step: a reminder</em></div>
+              </div>
+              <h4 class="dm-h">Orders by month</h4>
+              <div class="dm-bars" aria-hidden="true"><i style="--h:60%"></i><i style="--h:72%"></i><i style="--h:55%"></i><i style="--h:80%"></i><i style="--h:68%"></i><i style="--h:90%"></i></div>
+              <h4 class="dm-h">My clinics, by priority</h4>
+              <ul class="dm-time">
+                <li><b>1. Dr. Ido Navon · Netanya</b>No order in a long time, and an open promise.</li>
+                <li><b>2. Dr. Liat Ramon · Be'er Sheva</b>Open debt, worth a call before a visit.</li>
+                <li><b>3. Dr. Rotem Adler · Haifa</b>Orders down compared to last quarter.</li>
+              </ul>
+            </div>
+          </figure>
         </div>
         <div class="agent-full" id="agent-noa" hidden>
         <div class="agent-row agent-row-flip reveal">
@@ -644,57 +726,6 @@
               <div class="viz-note">🔍 A new charge of 39.90 ₪ - Penny asks before she categorizes it</div>
             </figure>
           </div>
-        </div>
-        <div class="agent-full" id="agent-dash" hidden>
-          <figure class="dm reveal" aria-label="Demo: a sales manager's dashboard">
-            <div class="dm-bar">
-              <div class="dm-tabs" role="tablist" aria-label="Dashboard screens">
-                <button type="button" role="tab" class="dm-tab" id="dmt-1" aria-controls="dmp-1" aria-selected="true">Sales manager screen</button>
-                <button type="button" role="tab" class="dm-tab" id="dmt-2" aria-controls="dmp-2" aria-selected="false" tabindex="-1">Sales rep screen</button>
-              </div>
-              <span class="demo-tag">Demo · fictional names and numbers</span>
-            </div>
-            <div class="dm-panel" id="dmp-1" role="tabpanel" aria-labelledby="dmt-1">
-              <div class="dm-seg" aria-hidden="true"><span>Day</span><span>Week</span><span class="on">Month</span><span>Year</span></div>
-              <h4 class="dm-h">Urgent from the field</h4>
-              <div class="dm-urgent">
-                <div class="dm-u dm-u-red"><strong>Dr. Ido Navon · Netanya</strong><span>Hasn't ordered in 47 days, and usually orders every month.</span><em>Shira Aviv · Next step: a call this week</em></div>
-                <div class="dm-u dm-u-amber"><strong>Dr. Liat Ramon · Be'er Sheva</strong><span>Open debt of 18,400 ₪, part of it overdue.</span><em>Alon Dagan · Next step: a reminder</em></div>
-              </div>
-              <h4 class="dm-h">The field team</h4>
-              <div class="dm-reps">
-                <div class="dm-rep" style="--r:#2a78d6"><b>Shira Aviv</b><strong>₪412K</strong><span class="dm-pill dm-up">+8%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,18 14,15 28,17 42,10 56,12 70,5 80,6"/></svg><small>31 orders · ₪356K collected · 24 visits</small></div>
-                <div class="dm-rep" style="--r:#eb6834"><b>Alon Dagan</b><strong>₪368K</strong><span class="dm-pill dm-down">-4%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,6 14,8 28,7 42,12 56,11 70,16 80,15"/></svg><small>27 orders · ₪301K collected · 19 visits</small></div>
-                <div class="dm-rep" style="--r:#1baf7a"><b>Noam Berkovitz</b><strong>₪295K</strong><span class="dm-pill dm-up">+12%</span><svg viewBox="0 0 80 24" aria-hidden="true"><polyline points="0,20 14,18 28,15 42,14 56,9 70,8 80,4"/></svg><small>22 orders · ₪270K collected · 21 visits</small></div>
-              </div>
-              <h4 class="dm-h">Debts and issues</h4>
-              <div class="dm-chips">
-                <span><b>6</b>Overdue debt</span><span><b>9</b>Declining customers</span><span><b>4</b>No contact 30+ days</span><span><b>7</b>Ordered through the office</span><span><b>3</b>Discounts to review</span>
-              </div>
-            </div>
-            <div class="dm-panel" id="dmp-2" role="tabpanel" aria-labelledby="dmt-2" hidden>
-              <h4 class="dm-h dm-clinic" style="color:#2a78d6">Shira Aviv · My personal screen</h4>
-              <div class="dm-tiles">
-                <div><b>₪412K</b><span>Revenue this month</span></div>
-                <div><b>31</b><span>Orders</span></div>
-                <div><b>₪356K</b><span>Collected</span></div>
-                <div><b>24</b><span>Visits and calls</span></div>
-              </div>
-              <h4 class="dm-h">Urgent for me</h4>
-              <div class="dm-urgent">
-                <div class="dm-u dm-u-red"><strong>Dr. Ido Navon · Netanya</strong><span>Hasn't ordered in 47 days. Agreed to send him a study.</span><em>Next step: a call this week</em></div>
-                <div class="dm-u dm-u-amber"><strong>Dr. Liat Ramon · Be'er Sheva</strong><span>Open debt of 18,400 ₪.</span><em>Next step: a reminder</em></div>
-              </div>
-              <h4 class="dm-h">Orders by month</h4>
-              <div class="dm-bars" aria-hidden="true"><i style="--h:60%"></i><i style="--h:72%"></i><i style="--h:55%"></i><i style="--h:80%"></i><i style="--h:68%"></i><i style="--h:90%"></i></div>
-              <h4 class="dm-h">My clinics, by priority</h4>
-              <ul class="dm-time">
-                <li><b>1. Dr. Ido Navon · Netanya</b>No order in a long time, and an open promise.</li>
-                <li><b>2. Dr. Liat Ramon · Be'er Sheva</b>Open debt, worth a call before a visit.</li>
-                <li><b>3. Dr. Rotem Adler · Haifa</b>Orders down compared to last quarter.</li>
-              </ul>
-            </div>
-          </figure>
         </div>
       </div>
     </section>
