@@ -10,12 +10,14 @@ AiFler builds AI agents in Hebrew for dental clinics and dental companies, and c
 - גבי: עובדת מאחורי הקלעים לצוות המרפאה או החברה (גבייה, ומעקב אחרי מטופלים או הזמנות)
 - סאמי: תמלול וסיכום פגישות על המחשב, מתנה: https://aifler.co.il/sammy/
 - פני: בת-שיח אישית לכסף, מתנה: https://aifler.co.il/penny/
+- אדי: עורך וידאו שמחזיר ריל מוכן מסרטון גולמי, על המחשב שלך, מתנה: https://aifler.co.il/edi/
 
 ## דפים
 - [דף הבית](https://aifler.co.il/): הסוכנים, איך זה עובד, שאלות נפוצות
 - [Home in English](https://aifler.co.il/en/)
 - [סאמי](https://aifler.co.il/sammy/) · [Sammy](https://aifler.co.il/en/sammy/)
 - [פני](https://aifler.co.il/penny/) · [Penny](https://aifler.co.il/en/penny/)
+- [אדי](https://aifler.co.il/edi/) · [Edi](https://aifler.co.il/en/edi/)
 - [מאמרים](https://aifler.co.il/articles/) · [Articles](https://aifler.co.il/en/articles/)
 - [סוכן AI או מזכירה? מה ההבדל במרפאת שיניים](https://aifler.co.il/ai-agent-or-front-desk/)
 - [איך סוכן AI עוזר לאנשי מכירות בשטח בחברה דנטלית](https://aifler.co.il/ai-agent-dental-sales-reps/)

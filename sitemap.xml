@@ -38,6 +38,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/sammy/"/>
   </url>
   <url>
+    <loc>https://aifler.co.il/edi/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/edi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/edi/"/>
+  </url>
+  <url>
+    <loc>https://aifler.co.il/en/edi/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/edi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/edi/"/>
+  </url>
+  <url>
     <loc>https://aifler.co.il/privacy/</loc>
     <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/privacy/"/>
