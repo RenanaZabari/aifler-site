@@ -203,4 +203,22 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/summarize-team-meetings-with-sammy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/summarize-team-meetings-with-sammy/"/>
   </url>
+  <url>
+    <loc>https://aifler.co.il/evyatar/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/evyatar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/evyatar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aifler.co.il/evyatar/"/>
+  </url>
+  <url>
+    <loc>https://aifler.co.il/en/evyatar/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/evyatar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/evyatar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aifler.co.il/evyatar/"/>
+  </url>
+  <url>
+    <loc>https://aifler.co.il/cancellation/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
 </urlset>
