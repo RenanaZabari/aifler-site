@@ -220,5 +220,13 @@
   <url>
     <loc>https://aifler.co.il/cancellation/</loc>
     <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/cancellation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/cancellation/"/>
+  </url>
+  <url>
+    <loc>https://aifler.co.il/en/cancellation/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/cancellation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/cancellation/"/>
   </url>
 </urlset>
