@@ -1353,3 +1353,22 @@ html[dir="ltr"] .gift-evyatar .buy-list { text-align: left; }
 @media (min-width: 800px) { .features-row3 { grid-template-columns: repeat(3, 1fr); } }
 .what-group { margin: 40px 0 0; font-size: 1.4rem; text-align: center; color: #fff; }
 .what-group:first-of-type { margin-top: 24px; }
+
+/* nav: agents dropdown */
+.nav-drop { position: relative; display: inline-flex; align-items: center; gap: 2px; }
+.nav-drop-btn { background: none; border: 0; padding: 8px 6px; margin: 0; color: var(--ink); cursor: pointer; line-height: 1; border-radius: 6px; }
+.nav-drop-btn:hover, .nav-drop-btn:focus-visible { color: var(--accent-2); }
+.nav-drop-btn svg { transition: transform .15s; }
+.nav-drop.is-open .nav-drop-btn svg { transform: rotate(180deg); }
+.nav-menu {
+  display: none; position: absolute; inset-block-start: 100%; inset-inline-start: -12px; z-index: 60;
+  min-width: 290px; padding: 10px; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 14px; box-shadow: 0 14px 34px rgba(27, 29, 46, .18);
+}
+.nav-drop:hover .nav-menu, .nav-drop:focus-within .nav-menu, .nav-drop.is-open .nav-menu { display: block; }
+.nav-menu-h { margin: 6px 10px 4px; font-size: .78rem; font-weight: 700; color: var(--ink-soft); }
+.site-nav .nav-menu a { display: block; padding: 8px 10px; border: 0; border-radius: 9px; white-space: normal; font-size: .95rem; }
+.site-nav .nav-menu a strong { display: block; font-weight: 700; }
+.site-nav .nav-menu a span { display: block; font-size: .85rem; color: var(--ink-soft); font-weight: 400; }
+.site-nav .nav-menu a:hover, .site-nav .nav-menu a:focus-visible { background: var(--surface-alt); color: var(--ink); }
+@media (max-width: 640px) { .nav-menu { inset-inline-start: 0; min-width: min(290px, 86vw); } }

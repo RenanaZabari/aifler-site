@@ -234,4 +234,20 @@
     card.querySelector(".flip-front").addEventListener("click", function () { setFlipped(card, true); });
     card.querySelector(".flip-return").addEventListener("click", function () { setFlipped(card, false); card.querySelector(".flip-turn").focus(); });
   });
+
+  // Header nav: agents dropdown (tap the arrow on touch screens)
+  document.querySelectorAll(".nav-drop").forEach(function (d) {
+    var b = d.querySelector(".nav-drop-btn");
+    b.addEventListener("click", function () {
+      var on = !d.classList.contains("is-open");
+      d.classList.toggle("is-open", on);
+      b.setAttribute("aria-expanded", on ? "true" : "false");
+    });
+    document.addEventListener("click", function (e) {
+      if (!d.contains(e.target)) { d.classList.remove("is-open"); b.setAttribute("aria-expanded", "false"); }
+    });
+    d.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { d.classList.remove("is-open"); b.setAttribute("aria-expanded", "false"); b.focus(); }
+    });
+  });
 })();
