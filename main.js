@@ -223,51 +223,15 @@
     });
   }
 
-  // Agent flip cards: tap to turn, "all details" opens the full block below the cards (one at a time)
-  var fullBlocks = document.querySelectorAll(".agent-full");
-  var flipGrid = document.querySelector(".flip-grid");
+  // Agent flip cards: tap to turn; "to the page" is a normal link to the agent's own page
   function setFlipped(card, on) {
     card.classList.toggle("is-flipped", on);
     card.querySelector(".flip-front").inert = on;
     card.querySelector(".flip-back").inert = !on;
   }
-  function closeFull() {
-    fullBlocks.forEach(function (b) { b.hidden = true; });
-    document.querySelectorAll(".flip-open").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
-  }
-  function openFull(id, scroll) {
-    var block = document.getElementById("agent-" + id);
-    if (!block) return;
-    closeFull();
-    block.hidden = false;
-    block.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("is-visible"); });
-    var btn = document.querySelector('.flip[data-agent="' + id + '"] .flip-open');
-    if (btn) btn.setAttribute("aria-expanded", "true");
-    if (scroll) block.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
-  }
   document.querySelectorAll(".flip").forEach(function (card) {
-    var id = card.getAttribute("data-agent");
     card.querySelector(".flip-back").inert = true;
     card.querySelector(".flip-front").addEventListener("click", function () { setFlipped(card, true); });
     card.querySelector(".flip-return").addEventListener("click", function () { setFlipped(card, false); card.querySelector(".flip-turn").focus(); });
-    card.querySelector(".flip-open").addEventListener("click", function () { openFull(id, true); });
   });
-  fullBlocks.forEach(function (b) {
-    var close = document.createElement("button");
-    close.type = "button";
-    close.className = "agent-close";
-    close.textContent = ui.close;
-    close.addEventListener("click", function () {
-      closeFull();
-      if (flipGrid) flipGrid.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
-    });
-    b.appendChild(close);
-  });
-  function openFromHash() {
-    var el = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
-    var block = el && el.closest ? el.closest(".agent-full") : null;
-    if (block) { openFull(block.id.replace("agent-", ""), false); el.scrollIntoView(); }
-  }
-  window.addEventListener("hashchange", openFromHash);
-  openFromHash();
 })();

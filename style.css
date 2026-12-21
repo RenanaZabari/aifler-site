@@ -1062,7 +1062,8 @@ section { padding: 56px 0; }
   font: inherit; font-weight: 700; cursor: pointer; border-radius: 999px; padding: 8px 18px;
   border: 2px solid var(--primary); background: transparent; color: var(--ink);
 }
-.flip-open { background: var(--primary); color: var(--primary-ink); }
+.flip-open { background: var(--primary); color: var(--primary-ink); text-decoration: none; display: inline-block; text-align: center; }
+.flip-open:hover { filter: brightness(1.08); }
 .flip-turn:hover, .flip-return:hover { background: var(--primary); color: var(--primary-ink); }
 .flip-return { border-color: var(--line); font-weight: 500; align-self: flex-start; }
 .agent-close { display: block; margin: 36px auto 0; font: inherit; font-weight: 700; cursor: pointer; border-radius: 999px; padding: 8px 20px; border: 2px solid #f2f2f7; background: transparent; color: #f2f2f7; }
@@ -1330,3 +1331,25 @@ html[dir="ltr"] .gift-evyatar .buy-list { text-align: left; }
 .video-transcript summary { cursor: pointer; font-weight: 700; color: var(--ink); padding: 8px 0; }
 .video-transcript h3 { font-size: .95rem; margin: 14px 0 6px; color: var(--ink); }
 .video-transcript p { margin: 0 0 8px; }
+
+/* agent pages for built-to-order agents (Lina, Noa, Gabi) */
+.gift-lina { --gift: var(--lina); }
+.gift-noa { --gift: var(--noa); }
+.gift-gabi { --gift: var(--gabi); }
+.gift-hero .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.gift-hero-solo .gift-hero-grid { grid-template-columns: 1fr; }
+.gift-hero-emoji { font-size: 4rem; line-height: 1; display: block; margin-bottom: 8px; }
+.agent-page-card .agent-row { margin-top: 0; }
+.leave-lead { max-width: 560px; margin: 0 auto 20px; color: var(--ink-soft); }
+.leave-alt { margin: 20px 0 0; }
+.gift-hero-ph { display: flex; align-items: center; justify-content: center; background: var(--gift, var(--accent-soft)); }
+.gift-hero-ph span { font-size: clamp(4rem, 12vw, 7rem); line-height: 1; }
+.gift-hero-char { aspect-ratio: 3 / 4; max-width: 340px; justify-self: center; object-fit: cover; object-position: center top; background: #fff; }
+@media (max-width: 899px) { .gift-hero-char { max-height: none; max-width: 260px; margin-inline: auto; } }
+.gift-hero-cut { aspect-ratio: 2 / 3; background: var(--gift, var(--accent-soft)); object-fit: contain; object-position: center bottom; }
+
+/* agent pages: six-card rows and group titles */
+.features-row3 { grid-template-columns: 1fr; }
+@media (min-width: 800px) { .features-row3 { grid-template-columns: repeat(3, 1fr); } }
+.what-group { margin: 40px 0 0; font-size: 1.4rem; text-align: center; color: #fff; }
+.what-group:first-of-type { margin-top: 24px; }

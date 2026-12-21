@@ -241,4 +241,40 @@
     <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/cancellation/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/cancellation/"/>
   </url>
+  <url>
+    <loc>https://aifler.co.il/lina/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/lina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/lina/"/>
+  </url>
+  <url>
+    <loc>https://aifler.co.il/en/lina/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/lina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/lina/"/>
+  </url>
+  <url>
+    <loc>https://aifler.co.il/noa/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/noa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/noa/"/>
+  </url>
+  <url>
+    <loc>https://aifler.co.il/en/noa/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/noa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/noa/"/>
+  </url>
+  <url>
+    <loc>https://aifler.co.il/gabi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/gabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/gabi/"/>
+  </url>
+  <url>
+    <loc>https://aifler.co.il/en/gabi/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="he" href="https://aifler.co.il/gabi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aifler.co.il/en/gabi/"/>
+  </url>
 </urlset>
