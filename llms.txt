@@ -1,8 +1,8 @@
 # AiFler
 
-> AiFler בונה סוכני AI בעברית למרפאות שיניים ולחברות דנטליות (ואפשר להתאים גם לעסקים אחרים). הסוכנים עובדים כמו עוד איש צוות במשרד: מענה למטופלים בוואטסאפ, מעקב אחרי גבייה ומטופלים שלא חזרו, דיווחים מהשטח ומעקב אחרי משימות מישיבות. שם מסחרי של Indy Enterprises Ltd (אינדי יזמות בע"מ). הבעלים והבונה: רננה צברי, מעל 20 שנה בעולם רפואת השיניים.
+> AiFler בונה סוכני AI בעברית למרפאות שיניים ולחברות דנטליות (ואפשר להתאים גם לתחומים אחרים, או לבנות סוכן מותאם אישית). הסוכנים עובדים כמו עוד איש צוות במשרד: מענה למטופלים בוואטסאפ, מעקב אחרי גבייה ומטופלים שלא חזרו, דיווחים מהשטח ומעקב אחרי משימות מישיבות. שם מסחרי של Indy Enterprises Ltd (אינדי יזמות בע"מ). מאחורי AiFler: רננה צברי, מפתחת פתרונות AI לעולם רפואת השיניים, עם יותר מ-20 שנה בעולם רפואת השיניים. היא מתחילה מהעומס, בונה לו סוכן מסבירה ומלווה את הכניסה שלו לעבודה.
 
-AiFler builds AI agents in Hebrew for dental clinics and dental companies, and can adapt them to other businesses. The agents work like another member of the office team.
+AiFler builds AI agents in Hebrew for dental clinics and dental companies, and can adapt them to other fields, or build a custom agent for them. The agents work like another member of the office team.
 
 ## הסוכנים
 - לינה: עוזרת בוואטסאפ לאנשי מכירות בשטח: https://aifler.co.il/lina/
