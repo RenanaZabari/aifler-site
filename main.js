@@ -1,4 +1,75 @@
+// floating contact button: WhatsApp, Instagram, Facebook
 (function () {
+  try { if (sessionStorage.getItem("contactHidden")) return; } catch (e) {}
+  var en = document.documentElement.lang === "en";
+  var t = en
+    ? { open: "Contact us", hide: "Hide the contact button", wa: "WhatsApp", ig: "Instagram", fb: "Facebook" }
+    : { open: "צרו קשר", hide: "להסתיר את כפתור יצירת הקשר", wa: "וואטסאפ", ig: "אינסטגרם", fb: "פייסבוק" };
+  var svg = function (body) { return '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + body + "</svg>"; };
+  var links = [
+    ["https://wa.me/972559666138", t.wa, svg('<path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2.2-1-1 1c-1.2-.5-2.2-1.5-2.7-2.7l1-1-1-2.200z"/>')],
+    ["https://www.instagram.com/aifler.co.il/", t.ig, svg('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/>')],
+    ["https://www.facebook.com/profile.php?id=61595782714286", t.fb, svg('<path d="M14.500 8H17V4h-2.500A4.500 4.500 0 0 0 10 8.500V11H7v4h3v6h4v-6h2.500l.5-4h-3V8.700c0-.4.3-.7.500-.7z"/>')]
+  ];
+  var side = en ? "right" : "left";
+  var style = document.createElement("style");
+  style.textContent =
+    ".cf{position:fixed;bottom:16px;" + side + ":16px;z-index:90;display:flex;flex-direction:column;gap:8px;align-items:" + (en ? "flex-end" : "flex-end") + "}" +
+    ".cf button,.cf a{font:inherit;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}" +
+    ".cf-main{display:flex;align-items:center;gap:8px;border:2px solid #fff;border-radius:999px;background:#0a7461;color:#fff;padding:12px 18px;font-weight:700}" +
+    ".cf-x{position:absolute;bottom:38px;" + side + ":-8px;width:28px;height:28px;border-radius:50%;border:1px solid #6b6d7c;background:#fff;color:#1b1d2e;line-height:1;padding:0;font-size:18px}" +
+    ".cf-menu{display:flex;flex-direction:column;gap:8px}.cf-menu[hidden]{display:none}" +
+    ".cf-menu a{display:flex;align-items:center;gap:8px;background:#fff;color:#1b1d2e;border:1px solid #d9dae4;border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:700}" +
+    "@media print{.cf{display:none}}";
+  var box = document.createElement("div");
+  box.className = "cf";
+  var menu = document.createElement("div");
+  menu.className = "cf-menu";
+  menu.id = "cf-menu";
+  menu.hidden = true;
+  links.forEach(function (l) {
+    var a = document.createElement("a");
+    a.href = l[0];
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.innerHTML = l[2] + "<span>" + l[1] + "</span>";
+    menu.appendChild(a);
+  });
+  var main = document.createElement("button");
+  main.type = "button";
+  main.className = "cf-main";
+  main.setAttribute("aria-expanded", "false");
+  main.setAttribute("aria-controls", "cf-menu");
+  main.innerHTML = svg('<path d="M4 5h16v11H9l-5 4z"/>') + "<span>" + t.open + "</span>";
+  var x = document.createElement("button");
+  x.type = "button";
+  x.className = "cf-x";
+  x.setAttribute("aria-label", t.hide);
+  x.textContent = "×";
+  function toggle(open) {
+    menu.hidden = !open;
+    main.setAttribute("aria-expanded", open ? "true" : "false");
+    x.style.display = open ? "none" : "";
+  }
+  main.addEventListener("click", function () { toggle(menu.hidden); });
+  x.addEventListener("click", function () {
+    box.remove();
+    try { sessionStorage.setItem("contactHidden", "1"); } catch (e) {}
+  });
+  box.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !menu.hidden) { toggle(false); main.focus(); }
+  });
+  box.appendChild(menu);
+  box.appendChild(main);
+  box.appendChild(x);
+  document.head.appendChild(style);
+  document.body.appendChild(box);
+})();
+
+// pages that only need the contact button stop here
+(function () {
+  var tag = document.querySelector("script[src^='/main.js']");
+  if (tag && tag.hasAttribute("data-contact-only")) return;
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var rtl = document.documentElement.dir !== "ltr";
   var en = document.documentElement.lang === "en";
