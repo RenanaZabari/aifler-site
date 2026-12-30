@@ -1,15 +1,16 @@
-// floating contact button: WhatsApp, Instagram, Facebook
+// floating contact button: WhatsApp, Instagram, Facebook, LinkedIn
 (function () {
   try { if (sessionStorage.getItem("contactHidden")) return; } catch (e) {}
   var en = document.documentElement.lang === "en";
   var t = en
-    ? { open: "Contact us", hide: "Hide the contact button", wa: "WhatsApp", ig: "Instagram", fb: "Facebook" }
-    : { open: "צרו קשר", hide: "להסתיר את כפתור יצירת הקשר", wa: "וואטסאפ", ig: "אינסטגרם", fb: "פייסבוק" };
+    ? { open: "Contact us", hide: "Hide the contact button", wa: "WhatsApp", ig: "Instagram", fb: "Facebook", li: "LinkedIn" }
+    : { open: "צרו קשר", hide: "להסתיר את כפתור יצירת הקשר", wa: "וואטסאפ", ig: "אינסטגרם", fb: "פייסבוק", li: "לינקדאין" };
   var svg = function (body) { return '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + body + "</svg>"; };
   var links = [
     ["https://wa.me/972559666138", t.wa, svg('<path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2.2-1-1 1c-1.2-.5-2.2-1.5-2.7-2.7l1-1-1-2.200z"/>')],
     ["https://www.instagram.com/aifler.co.il/", t.ig, svg('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6" fill="currentColor"/>')],
-    ["https://www.facebook.com/profile.php?id=61595782714286", t.fb, svg('<path d="M14.500 8H17V4h-2.500A4.500 4.500 0 0 0 10 8.500V11H7v4h3v6h4v-6h2.500l.5-4h-3V8.700c0-.4.3-.7.500-.7z"/>')]
+    ["https://www.facebook.com/profile.php?id=61595782714286", t.fb, svg('<path d="M14.500 8H17V4h-2.500A4.500 4.500 0 0 0 10 8.500V11H7v4h3v6h4v-6h2.500l.5-4h-3V8.700c0-.4.3-.7.500-.7z"/>')],
+    ["https://www.linkedin.com/company/aifler/", t.li, svg('<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.500V17M12 17v-6.500M12 13c0-1.500 1-2.500 2.500-2.500S17 11.500 17 13v4"/><circle cx="8" cy="7.500" r=".6" fill="currentColor"/>')]
   ];
   var side = en ? "right" : "left";
   var style = document.createElement("style");
